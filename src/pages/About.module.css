@@ -1,0 +1,18 @@
+.about {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.about h1 {
+  color: #0d47a1;
+  margin-bottom: 1rem;
+}
+
+.about h2 {
+  margin-top: 1.5rem;
+  color: #1565c0;
+}
